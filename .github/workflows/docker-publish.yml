@@ -50,8 +50,8 @@ jobs:
         uses: docker/metadata-action@v5
         with:
           images: |
-            docker.io/wealthfolio/wealthfolio
-            docker.io/afadil/wealthfolio
+            # docker.io/wealthfolio/wealthfolio
+            # docker.io/afadil/wealthfolio
             ghcr.io/${{ github.repository_owner }}/wealthfolio
           tags: |
             type=semver,pattern={{version}}
